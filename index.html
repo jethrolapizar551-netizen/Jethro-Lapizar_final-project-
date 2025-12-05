@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Jethro Lapizar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav>
+    <div class="logo">Port<span>folio</span></div>
+    <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <div class="text">
+        <h1>Hi, I’m Jethro Lapizar <br> ICT-2A <span>CODER</span></h1>
+        <p>Welcome to my portfolio</p>
+    </div>
+    <div class="cercle">
+        <img src="ANIME.webp" alt="ANIME">
+    </div>
+</header>
+
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-container">
+
+        
+        <div class="project-card">
+            <h3>Jets Foods</h3>
+            <a href="https://midtermproject-lapizar.netlify.app/" target="_blank" class="btn">Visit Live Site</a>
+            <a href="https://github.com/jethrolapizar551-netizen/Jets-foods.git" target="_blank" class="btn">View on GitHub</a>
+            <button class="btn" onclick="copyCloneCommand('gh repo clone jethrolapizar551-netizen/Jets-foods')">Clone Repo</button>
+        </div>
+
+      
+        <div class="project-card">
+            <h3>Midterm Project</h3>
+            <a href="https://midtermproject-lapizar.netlify.app/" target="_blank" class="btn">Visit Live Site</a>
+            <a href="https://github.com/jethrolapizar-hub/Midtermproject-Lapizar.git" target="_blank" class="btn">View on GitHub</a>
+            <button class="btn" onclick="copyCloneCommand('gh repo clone jethrolapizar-hub/Midtermproject-Lapizar')">Clone Repo</button>
+        </div>
+
+    </div>
+</section>
+
+
+<script>
+    function copyCloneCommand(command) {
+        navigator.clipboard.writeText(command).then(() => {
+            alert('Clone command copied to clipboard:\n' + command);
+        }, (err) => {
+            alert('Failed to copy: ', err);
+        });
+    }
+</script>
+
+</body>
+</html>
